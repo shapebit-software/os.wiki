@@ -1,6 +1,8 @@
 ## ShapeBit Docs
 
 - [Introduction](Home)
+- [Installing ShapeBit](Install)
+- [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Vision](Vision)
 - [Architecture](Architecture)
   - [Base System](Architecture-Base)
