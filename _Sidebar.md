@@ -1,8 +1,6 @@
 ## ShapeBit Docs
 
 - [Introduction](Home)
-- [Installing ShapeBit](Install)
-- [Keyboard Shortcuts](Keyboard-Shortcuts)
 - [Vision](Vision)
 - [Architecture](Architecture)
   - [Base System](Architecture-Base)
@@ -12,7 +10,9 @@
   - [Recovery](Architecture-Recovery)
   - [Applications](Architecture-Applications)
   - [Desktop](Architecture-Desktop)
-- [Building](Building)
-- [Development](Development)
-- [Testing](Testing)
+- [User Guide](User-Guide)
+  - [Installing](Install)
+  - [Shortcuts](Shortcuts)
+- [Developer Guide](Developer-Guide)
+  - [Testing](Testing)
 - [License](License)
