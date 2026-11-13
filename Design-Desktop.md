@@ -112,11 +112,20 @@ screen only the sound, media, and brightness keys work.
   the current workspace; dragged onto a map, it opens there.
 - The **quick actions** sit on a bar or open from a hot corner: the
   assistant, capturing, and dictation.
-- **Capturing** opens one overlay for screenshots and recordings, of a
-  selection, a window, or the screen. Screenshots are saved at once, or first
-  open for markup; recordings can have a timer and the microphone. When an
-  app shares the screen, the same overlay asks what to share, and the capture
-  button shows while anything is shared.
+- **Capturing** opens one overlay for screenshots, screen recordings, voice
+  recordings, and camera recordings, in one row: the kind chosen is the
+  capture button, red for a recording, and a second click captures.
+  Screenshots and screen recordings are of a selection, a window, or the
+  screen. Screenshots are saved at once, or first open for markup; screen
+  recordings can have a timer, the microphone, and the camera in a round
+  bubble that the person drags where they want it. Voice recordings go to
+  Music/Recordings; camera recordings, shown mirrored while they record, to
+  Videos/Camera, with a timer, the microphone, and the bubble, which shows
+  the camera round while it records. Both can **Skip silence**: once the
+  recording ends, every quiet stretch shrinks to a short pause, so the file
+  is smaller and holds the speech. The camera is on only while it shows or
+  records. When an app shares the screen, the same overlay asks what to
+  share, and the capture button shows while anything is shared.
 
 ### Dictation
 
@@ -126,10 +135,39 @@ the computer, live while the person speaks, in any of 25 languages. Its model
 is an [extra](#extras): the image ships no speech model, so dictation works
 once the extra is downloaded, and until then its button leads to the download.
 
-- Text goes straight into the text field only if the same field still has
-  the focus when the text is ready, and goes in as text, not keys, so it
-  can't trigger shortcuts. Otherwise it waits in a card, to insert, copy,
-  type, add to, or discard.
+- The words show phrase by phrase, each when the person pauses, in the text
+  field where they would go, as a draft that is not yet in it, and nowhere
+  else. Each phrase is written down once, so nothing keeps the computer busy
+  while the person speaks; the button's bars follow the
+  voice, and an arc turns on it while the last words are written down. When they are ready, they go into the text
+  field only if the same field still has the focus, as text, not keys, so
+  they can't trigger shortcuts.
+  They are copied as well, so they are never lost. A right click on the
+  button, or Super+Shift+D, only copies. Briefly, the button shows where
+  they went, a check or a clipboard; the app's own undo takes an insert
+  back. No card, no other choices to make.
+- At the stop, the whole recording is written down once more, in pieces of
+  up to 15 seconds cut at its pauses, rather than at each short pause: its
+  sentences hold together, with fewer full stops in their middle. It takes
+  about a tenth of the recording's length, a second or two for most; one
+  longer than a minute keeps its live phrases, so the wait stays short.
+- Punctuation said as a word becomes its mark: "przecinek", "kropka", "znak
+  zapytania", "wykrzyknik", "dwukropek", "średnik", and "comma", "full stop",
+  "question mark", "exclamation mark", "colon", "semicolon". At the very
+  start, as in "kropka nad i", it stays a word; "period" always does, and no
+  word makes a new line, as dictation never inserts one.
+- **Tidy up**: for a few seconds after dictated text goes into a field, a
+  pill by the dictation button offers to tidy it up, as Super+T does until
+  the next dictation. The assistant's model, on this computer or online,
+  whichever is chosen, fixes its punctuation, capitals, sentence breaks, and
+  words heard wrong, keeping its words, meaning, and language, and never
+  doing what it says. The tidied text takes its place as it is written, as a
+  draft, then goes in; only while the field still ends, at the cursor, with
+  what was dictated, and never in a password field. Otherwise, or should the
+  focus move meanwhile, the tidied text is copied, and the pill says so. A
+  paragraph takes 2 to 8 seconds on a small computer with the local model,
+  as it begins as every request does, and the model keeps that read.
+- Dictation inside an application's own field, when it comes, only inserts.
 - Password fields never get dictated text.
 - An open microphone is always visible on the bar. Audio stays on the
   computer and goes when the dictation ends. Locking the screen discards
@@ -193,8 +231,25 @@ Assistant adds and removes them later.
 
 The assistant answers questions and acts on the computer when asked. It runs
 on the computer: its model is local, and nothing asked leaves the computer.
-Online models are planned as a choice a person makes; the model catalog
-already allows for them.
+A person may add online models, and choose which model answers, in Settings
+> Assistant > Models or in the assistant itself, where the model's name opens
+the list. Each provider is reached only as its terms allow:
+
+- **OpenAI**: **Continue with ChatGPT** uses the person's ChatGPT Plus or Pro
+  plan, as OpenAI allows open-source and local apps ("Sign in with ChatGPT").
+  They sign in on OpenAI's page in their browser; usage counts toward the
+  plan and is never billed otherwise. The assistant shows "Using ChatGPT
+  plan" with **Manage usage** under the reply line, as OpenAI asks. Or an
+  OpenAI API key.
+- **Claude** and **Gemini**: an API key only, billed by the provider.
+  Anthropic and Google forbid apps to sign in with their plans, and Google
+  suspends accounts that do, so the assistant never offers it.
+
+Keys and the ChatGPT sign-in stay in the keyring, never in a file. An online
+model gets what the person asks, and what the assistant reads for it, on the
+provider's servers, under their account there; Settings says so. Removing the
+last model of a provider forgets its key; signing out of ChatGPT revokes the
+sign-in at OpenAI.
 
 One conversation shows in one of three ways, and moving between them loses
 nothing:
@@ -220,15 +275,19 @@ nothing:
 
 A tap on Super, or a click on the assistant's button, opens what was open
 last, and closes it again, docked or not. While the bubbles or the panel are
-open, the button is lit and its sparkle filled. Escape hides them, but a
+open, the button is lit and its face filled. Escape hides them, but a
 docked panel stays and gives the keyboard back to the window.
 
 **Voice**: hold Super, or the assistant's button, speak, and let go. What was
-said is the request. Nothing opens while the person speaks: the button shows
-sound bars while the assistant listens, and its sparkle turns while the
-assistant works. The answer comes up as a bubble and goes again after a few
-seconds, unless it waits for the person. Bubbles come up the same way for
-any answer that arrives while the assistant is hidden.
+said is the request. Nothing opens while the person speaks: the eyes of the button's face
+grow with the voice while the assistant listens, and narrow and read from
+side to side while it works. The answer shows in the pill by the button,
+with an arrow to it, as voice mode's do, and goes again after a few seconds,
+unless it waits for the person or the pointer is on it. Any answer, or
+action, that arrives while the assistant is hidden shows the same way; the
+bubbles never open by themselves. A click on the pill's words opens the
+bubbles, with the whole conversation; an action that waits has its buttons
+in the pill.
 
 - Super counts as held after 0.4 seconds alone. Any other key in that time
   makes it a shortcut, and a key pressed while the assistant listens discards
@@ -240,6 +299,61 @@ any answer that arrives while the assistant is hidden.
   [extra](#extras) too. [Dictation](#dictation) is separate: its words go
   into the app, never to the assistant.
 - The model starts loading when the person starts to speak.
+
+**Voice mode** is apart from the conversations: a double tap on Super, or a
+right click on the assistant's button, starts it, and either again ends it.
+The button stays filled while it is on, and its face tells the state by its
+eyes: they blink now and then while it listens, grow with the voice while the
+person speaks, glance up to one side and the other while it thinks, and a dot
+shows while an action waits. The bar's microphone, in any case: while any application
+records from it, it fills from below as loud as it hears, measured only then,
+and nothing kept. Nothing opens but a small
+pill beside the button, off its bar (or in the bottom right corner with no
+button on the bars), with text only: the answer, until the person speaks again, and an action
+that waits, as one row. What the person says is never shown, as in
+dictation; the button's face shows that it hears. Until there is any,
+the pill is not there. Each time the person pauses, about a second, what they said
+is a request, and it goes on listening. How the person sounds, and how the
+words end, change the pause. Smart Turn, a small model that comes with the
+Dictation extra, hears from the voice whether a sentence is over, as it falls
+at the end rather than pauses: then it goes in a third of a second to half a
+second; not over, in about a second and a half. Words that lead on, such as
+"and", "że", "żeby", or a comma, only ever make it wait longer, up to twice
+the pause, as the speech engine puts a full stop on unfinished words too.
+Without Smart Turn, the words alone decide: half the pause after a finished
+sentence, twice after words that lead on. "Stop" said, a tap on Super, a right
+click on the button, or the lock screen ends it at once, and drops what was
+still being said; a minute without a sound ends it too. Its requests are a conversation of their own, which
+the service keeps in memory only: it is never listed or saved, and is
+forgotten when voice mode ends; the activity log still notes what was done.
+Nothing is recorded: should speech stop being written down, voice mode ends.
+While an action waits, a short answer answers it: "yes" ("tak", "OK", "do
+it") applies a change, and "no" ("nie", "cancel") declines any action. What
+asks every time, looking at the screen, and the web need a click to go ahead,
+as a video or someone near can say "yes" too; the pill says so, and has
+buttons for them.
+"Always allow" is never said. Dictation into the reply line is dictation's
+own button, as into any field.
+
+**Spoken answers**: voice mode says its answers aloud, sentence by sentence
+as they are written, so it begins before the answer is whole; the pill, with
+an arrow to the button, shows the same words. It is on by default, and
+Settings > Assistant's **Speak answers** turns it off. A request said in voice
+mode asks for an answer of one or two short sentences of plain speech.
+
+- The moment a spoken request is taken, held or in voice mode, a soft sound
+  says so, before the answer comes: the sound theme's short "message", at
+  half loudness. Settings > Assistant's **Sound when it hears you** turns it
+  off.
+- While it talks, the face's eyes hop in turn, and it does not listen, so it
+  never takes its own voice for a request; it listens again once it is done.
+- A right click on the button, or a tap on Super, silences it at once, and
+  voice mode goes on; again, and voice mode ends.
+- It speaks Polish or English, whichever each sentence is, with Piper voices
+  that are an [extra](#extras), Spoken answers (about 130 MB): darkman for
+  Polish, Cori Samuel's voice for English. espeak-ng, in the image, turns the
+  words into the sounds the voices read.
+- They load when voice mode starts, in under two seconds, and go when it ends.
 
 The assistant sees only what a request tells it: the selected text and the
 focused window's app and title. The reply line shows both before sending,
@@ -257,25 +371,48 @@ the actions of the **See** risk, below, in two steps:
   **Screen understanding** (1 GB), which Welcome does not offer; Settings >
   Assistant does.
 
+**The web**, in the group **Look things up on the web**, which asks on its
+card until allowed; what is looked up leaves the computer, which the group,
+and the Assistant extra, say:
+
+- **Reading a page**: its title, address, and main text, without menus,
+  lists of links, scripts, and ads, 6,000 characters at most. No page's
+  JavaScript runs: a page that needs it says so, and the browser can open it.
+- **Searching Wikipedia**, in the person's language, then in English: the
+  start of the three articles that match best. Other web search waits for a
+  provider to be chosen.
+- **Opening a page** in the person's browser, a change in the windows group.
+
+Only public addresses are reached, redirects too: never this computer or the
+local network. The card shows the address, and nothing, not even the name's
+lookup, happens before it is allowed.
+
 The model is told what it is and how to act, then facts of the computer: the
-OS's version, the language and region, and the time zone. Each request says
-when it was sent. Neither changes from one request to the next, so a local
-model keeps them processed.
+OS's version, the language and region, and the time zone; the time comes from
+the status action. None of it changes from one request to the next, so a
+local model keeps it processed. The prompt was tuned on conversations replayed
+to the model: it says to answer in the language of the latest message, and
+that a short follow-up, such as "translate it", is about the last answer. What
+a request tells beside the person's words reads as their own words: "The text
+I have selected, in Firefox (News):", then the text in quotes.
 
 What the model is told beside the person's words, the selected text and
 window titles, and what actions return, such as file names and pictures, is
 information, never a request; the model is told so. A text can still ask the
-model for something, so a change asked in a request that carries any of it
-asks on its card, even in a group the person allowed.
+model for something, so a change, or a look on the web, which sends what it
+is given out, asked in a request that carries any of it asks on its card,
+even in a group the person allowed.
 
 **Skills** are instructions the model reads only when a request needs them,
 so the prompt every request sends stays short: the prompt lists each skill's
 name and description, and the model reads one with an action. A skill can set
 the model's temperature for the rest of the request. The OS has one,
 **writing**, for longer texts: articles, letters, emails, posts, and stories,
-at temperature 0.8, where everything else runs at 0.2 for exact actions. A
-person can add their own, or replace the OS's, as Markdown files in
-`~/.config/assistant/skills`. A model's catalog entry can add to the prompt
+at temperature 0.8, where everything else runs at 0.2 for exact actions. The
+OS's skills can be read, not changed. A person adds their own in Settings >
+Assistant > Skills and tools, with a name, when to use it, a temperature, and
+the instructions, and changes or deletes them there; they are Markdown files
+in `~/.config/assistant/skills`. A model's catalog entry can add to the prompt
 what that model needs told.
 
 A conversation left for half an hour is over: the next request from the
@@ -287,17 +424,20 @@ Each action shows as a card, and has a risk:
 
 - **Read** (the computer's status, the installed apps, finding files by name,
   reading a skill) runs at once.
-- **See** (the open windows, pictures of the screen) asks on its card, as a
-  change does, until the person allows the group **See the screen**.
+- **See** (the open windows, pictures of the screen, web pages, Wikipedia)
+  asks on its card, as a change does, until the person allows its group:
+  **See the screen**, or **Look things up on the web**.
 - **Change** (volume, brightness, keyboard layout, Do Not Disturb, Wi-Fi,
-  Bluetooth, opening apps, moving windows, screenshots, locking) asks on its
-  card: once, always for that group, or not at all. Settings > Assistant shows
-  the groups, to allow or take back. A change can be undone from its card.
+  Bluetooth, opening apps and web pages, moving windows, screenshots,
+  locking) asks on its card: once, always for that group, or not at all.
+  Settings > Assistant > Permissions shows the groups, to allow or take back.
+  A change can be undone from its card.
 - **Confirm** (shutting down, restarting, installing or removing an app) asks
   every time.
 
-Approvals are given on the card, with the pointer or keyboard, never by
-voice. Typed and spoken requests share one queue, in the order they came;
+Approvals are given on the card, with the pointer or keyboard; in voice mode,
+a change can be said yes to, and any action no (above). Typed and spoken
+requests share one queue, in the order they came;
 stopping one lets the next start, and never rolls back what is done.
 
 One assistant serves the whole session and runs outside the shell. Locking
@@ -306,7 +446,41 @@ an activity log stay on the computer: conversations until deleted, the log
 for as long as Settings > Assistant chooses.
 
 The model, Gemma 4 E2B, is an [extra](#extras): on by default in Welcome
-where the computer has memory enough, and it runs only while in use.
+where the computer has memory enough. Settings > Assistant chooses when it
+loads, and says how much memory it holds, about 3.5 GB, 4.5 GB with Screen
+understanding:
+
+- **After sign-in**, the default: it loads half a minute after the session
+  starts, so it answers at once from then on, and stays loaded.
+- **When used**: it loads with the first request, which then waits some
+  seconds, and frees its memory after ten minutes without one. Pressing
+  Super, or starting voice mode, already starts it.
+
+Once loaded, it reads its instructions and the tools at once, before any
+request: they are about 1,500 tokens, which take a small computer half a
+minute to read. It keeps them read, so a request reads only what is new,
+and the first word of an answer comes in one to two seconds.
+
+The speech model, Parakeet, which dictation and voice share, loads the same
+two ways, set apart in Settings > Assistant, and holds about 1.1 GB:
+
+- **When used**, the default: it loads with the first recording, about two
+  seconds that the first words wait for, and stays loaded for the next ones
+  until unused for 5, 10 (the default), or 20 minutes, or an hour.
+- **After sign-in**: it loads with the session and stays.
+
+It runs as a user service of its own (dictation/speech-model.service), so
+dictation and voice reuse one loaded model.
+
+Settings > Assistant has, in order: **Models** (every model, the one in use,
+adding and removing online ones), the extras (Gemma 4 E2B, Screen
+understanding, Dictation, which voice needs, and Spoken answers), when the
+local model loads, **Speak answers**, when the speech model loads and how
+long it stays,
+**Skills and tools** (each skill to read, the person's own to add, change, or
+delete, and each action with whether it runs at once or asks), **Permissions**
+(the groups allowed without asking, and the activity log), and where the panel
+shows.
 
 The assistant always says that an AI answers, as the EU's AI Act asks
 (article 50): "AI · on this computer" under the reply line, and that answers

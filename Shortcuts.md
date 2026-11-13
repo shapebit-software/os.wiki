@@ -33,9 +33,11 @@ Moving a window past the last workspace makes a new one, up to eight.
 
 | Shortcut | Action |
 |---|---|
-| Super | Assistant: tap to open or close it, or hold while you speak |
+| Super | Assistant: tap to open or close it, hold while you speak, or double-tap for voice mode, which listens until you say "stop" or tap again |
 | Super+A | Apps |
-| Super+D | Dictate: tap to start and stop, or hold while you speak |
+| Super+D | Dictate into the app and copy: tap to start and stop, or hold while you speak |
+| Super+Shift+D | Dictate only to copy |
+| Super+T | Tidy up what was dictated last, in its place |
 | Super+N | Notifications |
 | Super+I | Settings |
 | Super+L | Lock the screen |
@@ -47,10 +49,10 @@ Moving a window past the last workspace makes a new one, up to eight.
 
 | Shortcut | Action |
 |---|---|
-| Print | Take a screenshot or a recording |
+| Print | Take a screenshot, or record the screen, the voice, or the camera |
 | Alt+Print | Capture the focused window |
 | Super+Print | Capture the screen |
-| Shift+Print | Start a recording, or stop one |
+| Shift+Print | Start a recording, of the kind last chosen, or stop one |
 
 ## Media keys
 
