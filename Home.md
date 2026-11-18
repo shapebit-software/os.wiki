@@ -1,10 +1,21 @@
 # ShapeBit Operating System
 
-ShapeBit OS is a source-available Linux operating system based on Fedora.
+ShapeBit OS is a source-available Linux operating system based on Fedora. It
+updates itself safely in the background, keeps your data encrypted, and comes
+with an assistant and dictation that run on your own computer.
 
+ShapeBit is a developer preview.
+
+- [Installing](Install): put ShapeBit on a PC or a virtual machine.
+- [Desktop](Desktop): bars, windows and workspaces, notifications,
+  screenshots, Settings, and Welcome.
+- [Shortcuts](Shortcuts): every keyboard shortcut.
+- [Apps](Apps): the built-in apps, installing more, and browsers.
+- [Dictation](Dictation): speak instead of typing.
+- [Assistant](Assistant): ask questions, and let it act for you.
+- [Updates](Updates): how ShapeBit stays current.
+- [Security](Security): encryption, and the recovery key.
+- [Containers](Containers): tools and development environments with
+  Distrobox.
 - [Vision](Vision): the principles behind ShapeBit.
-- [Design](Design): how the system is designed.
-- [User Guide](User-Guide): installing ShapeBit and using it.
-- [Development](Development): how the image is built, installed,
-  booted, updated, and tested.
-- [License](License): software, documentation, and brand licensing.
+- [License](License): licenses, source code, and the brand.
