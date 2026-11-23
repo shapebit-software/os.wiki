@@ -13,9 +13,8 @@ has enough memory (about 3.5 GB while loaded).
 - **Speak**: hold Super or the button, speak, and let go. The answer shows
   beside the button. Speaking needs the **Dictation** extra.
 - **Voice mode**: double-tap Super, or right-click the button. It listens
-  until you say "stop", tap Super, or are silent for a minute, and answers
-  aloud (with the **Spoken answers** extra; turn this off in Settings >
-  Assistant). Voice mode conversations are never saved.
+  until you say "stop", tap Super, or are silent for a minute. Voice mode
+  conversations are never saved.
 
 A conversation shows as **bubbles** by the button, in a **panel** on the
 right of the screen (push the pointer against the screen's right edge), or in

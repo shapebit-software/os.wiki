@@ -2,8 +2,10 @@
 
 ## ShapeBit OS
 
-ShapeBit OS is source-available. ShapeBit's own software is licensed under the
-[PolyForm Shield License 1.0.0](https://polyformproject.org/licenses/shield/1.0.0).
+ShapeBit OS is free and open-source software. ShapeBit's own software is
+licensed under the [GNU General Public License, version
+3](https://www.gnu.org/licenses/gpl-3.0.html) or any later version
+(GPL-3.0-or-later).
 Fedora, the Linux kernel, and the other software that ShapeBit includes keep
 their own licenses.
 
@@ -26,7 +28,8 @@ that release can be downloaded:
   podman artifact extract ghcr.io/shapebit-software/os:<version>-sources <directory>
   ```
 
-- **The installer**: its sources are
+- **The installer**: the sources of everything on it, including the system
+  it installs, are
   [`shapebit-installer-sources.tar`](https://download.shapebit.software/shapebit-installer-sources.tar),
   beside it.
 
@@ -49,7 +52,11 @@ license](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0).
 
 ## Brand identity
 
-The ShapeBit logo and other original brand artwork are copyrighted and are not
-licensed for reuse. The ShapeBit name and logo may also be protected under
-applicable trademark law. No trademark rights are granted by the software or
+The ShapeBit logo, wordmark, mascot, and other original brand artwork are
+copyrighted and are not covered by the GPL or any other license of ShapeBit.
+You may pass them on only unmodified, inside an unmodified copy of ShapeBit OS
+or its installer; a modified version must remove or replace them and must not
+be called ShapeBit. Settings > Licenses shows these terms beside ShapeBit's
+license, as `BRAND`. The ShapeBit name and logo may also be protected under applicable
+trademark law. No trademark rights are granted by the software or
 documentation licenses.

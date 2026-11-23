@@ -1,6 +1,6 @@
 # ShapeBit Operating System
 
-ShapeBit OS is a source-available Linux operating system based on Fedora. It
+ShapeBit OS is a free and open-source Linux operating system based on Fedora. It
 updates itself safely in the background, keeps your data encrypted, and comes
 with an assistant and dictation that run on your own computer.
 

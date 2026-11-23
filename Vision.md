@@ -18,7 +18,7 @@ No reinvented wheels, no "just rewrite it in Rust" as a strategy. Use existing s
 
 ## Find a sustainable way to build
 
-Lasting development needs funding and people who can work on it full-time. We don't yet know how ShapeBit will be received, or how AI and easier reverse engineering will change software business models. We chose the PolyForm Shield License to leave room for future funding, but we don't know whether it's the best approach. We're still experimenting and open to suggestions.
+Lasting development needs funding and people who can work on it full-time. We don't yet know how ShapeBit will be received, or how AI and easier reverse engineering will change software business models. ShapeBit's own code is free and open source, under the GNU GPL version 3 or later; we're still looking for the best way to fund it, and open to suggestions.
 
 ## Free to use, easy to make your own
 
