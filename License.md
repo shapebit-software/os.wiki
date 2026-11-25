@@ -2,12 +2,25 @@
 
 ## ShapeBit OS
 
-ShapeBit OS is free and open-source software. ShapeBit's own software is
-licensed under the [GNU General Public License, version
-3](https://www.gnu.org/licenses/gpl-3.0.html) or any later version
-(GPL-3.0-or-later).
-Fedora, the Linux kernel, and the other software that ShapeBit includes keep
-their own licenses.
+ShapeBit OS is free and open-source software. ShapeBit's own files are under
+open licenses, chosen by what each file is:
+
+- **Programs**, such as the desktop, the system, and updates: the
+  [GNU General Public License, version 3](https://www.gnu.org/licenses/gpl-3.0.html)
+  or any later version (GPL-3.0-or-later).
+- **Code that other programs can build on**, such as ShapeBit's colors: the
+  [GNU Lesser General Public License, version 3](https://www.gnu.org/licenses/lgpl-3.0.html)
+  or any later version (LGPL-3.0-or-later).
+- **Configuration and examples** you may want to copy, such as the window
+  manager's settings and the assistant's built-in skills: the
+  [MIT License](https://spdx.org/licenses/MIT.html).
+- **Documentation and artwork**, such as this guidebook: the
+  [Creative Commons Attribution-ShareAlike 4.0 International license](https://creativecommons.org/licenses/by-sa/4.0/)
+  (CC BY-SA 4.0).
+
+The [source repository](https://github.com/shapebit-software/os) lists the
+license of every file in `REUSE.toml`. Fedora, the Linux kernel, and the other
+software that ShapeBit includes keep their own licenses.
 
 **Settings > Licenses** shows the license of every component on your
 computer, and of each extra, also before you download it.
@@ -47,16 +60,16 @@ podman artifact extract ghcr.io/shapebit-software/os:<version>-sbom <directory>
 ## This guidebook
 
 Unless stated otherwise, this guidebook is licensed under the [Creative Commons
-Attribution-NonCommercial-NoDerivatives 4.0 International
-license](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0).
+Attribution-ShareAlike 4.0 International
+license](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0).
 
 ## Brand identity
 
 The ShapeBit logo, wordmark, mascot, and other original brand artwork are
-copyrighted and are not covered by the GPL or any other license of ShapeBit.
+copyrighted and are not covered by any of ShapeBit's open licenses.
 You may pass them on only unmodified, inside an unmodified copy of ShapeBit OS
 or its installer; a modified version must remove or replace them and must not
 be called ShapeBit. Settings > Licenses shows these terms beside ShapeBit's
-license, as `BRAND`. The ShapeBit name and logo may also be protected under applicable
+licenses, as `LICENSE-ShapeBit-Brand.txt`. The ShapeBit name and logo may also be protected under applicable
 trademark law. No trademark rights are granted by the software or
 documentation licenses.
