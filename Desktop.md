@@ -24,12 +24,20 @@ Apps that keep running without a window show their icons in the middle of the
 system bar: a click does what the app does for it, a right click opens its
 menu.
 
-In **Settings > Shell**, drag any item to another place, hide it, or make a
+In **Settings > Bars**, drag any item to another place, hide it, or make a
 dock button half size, so that two share a place. Click an item for its
-options, such as showing only on the main screen. Each bar can move to any
-edge and change its size. **Reset shell settings** brings back the bars and
-items as they first were, and a setting you changed shows **Reset** beside
-it.
+options, such as showing only on the main screen, or the battery's
+percentage. Each bar can move to any edge and change its size and its
+colors, by the wallpaper or the theme. **Reset bars, appearance, and
+windows** brings back the bars and items as they first were, and a setting
+you changed shows **Reset** beside it.
+
+## Light, dark, and themes
+
+**Settings > Appearance > Theme** makes the popovers, panels, and windows light
+or dark, or follows the wallpaper. Light and dark each have a theme, a set of
+colors: choose ShapeBit's, or add your own ([Themes](Themes)). Each bar
+follows the wallpaper behind it or the theme, or stays light or dark.
 
 ## Workspaces and windows
 
@@ -78,6 +86,10 @@ screen, your voice, or the camera:
 
 When an app asks to share your screen, the same overlay asks what to share.
 
+**Settings > Screenshots & Recording** has the same choices, and where
+screenshots are saved (Pictures/Screenshots at first), and whether they're
+copied too.
+
 ## Downloads and extras
 
 Everything the desktop downloads, such as apps, the browser, and extras, waits
@@ -91,12 +103,24 @@ add or remove them, in Welcome or **Settings > Assistant**.
 
 ## Settings
 
-Settings (Super+I) has only what works: **Account**, **Assistant**,
-**Language**, **Time**, **Desktop**, **Shell**, **Windows**, **Display**,
-**Mouse**, **Network**, **Sound**, **Apps**, **Downloads**, **Updates**, and
-**Licenses**, with a search across them. Settings for the whole computer,
-such as the system language and time zone, ask for an administrator's
-password.
+Settings (Super+I) has only what works, in four groups, with a search
+across them:
+
+- **Personal**: Account, Assistant, and Language & Region (the language,
+  formats, and time).
+- **Desktop**: Appearance, Bars, Windows, Notifications, and Screenshots &
+  Recording.
+- **Devices**: Display, Keyboard, Mouse & Touchpad, Sound, Power, Wi-Fi &
+  Network, and Bluetooth, each only when the computer has it. Mark a Wi-Fi
+  network **metered**, such as a phone's hotspot, and updates wait for
+  another.
+- **System**: About (the computer, its storage and security, and the
+  licenses), Apps, Downloads, Updates, and, for administrators, Users, who
+  add and remove the people who use the computer.
+
+Then **Extensions** turns the desktop's parts on and off. Settings for the
+whole computer, such as the system language and time zone, ask for an
+administrator's password.
 
 ## Welcome
 

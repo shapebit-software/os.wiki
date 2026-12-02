@@ -4,6 +4,7 @@
 - [Installing](Install)
 - [Desktop](Desktop)
   - [Shortcuts](Shortcuts)
+  - [Themes](Themes)
 - [Apps](Apps)
 - [Dictation](Dictation)
 - [Assistant](Assistant)
