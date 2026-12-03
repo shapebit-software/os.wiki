@@ -5,6 +5,7 @@
 - [Desktop](Desktop)
   - [Shortcuts](Shortcuts)
   - [Themes](Themes)
+  - [Accessibility](Accessibility)
 - [Apps](Apps)
 - [Dictation](Dictation)
 - [Assistant](Assistant)
