@@ -37,13 +37,13 @@ that release can be downloaded:
   with:
 
   ```sh
-  podman artifact pull ghcr.io/shapebit-software/os:<version>-sources
-  podman artifact extract ghcr.io/shapebit-software/os:<version>-sources <directory>
+  podman artifact pull ghcr.io/shapebit-software/desktop:<version>-sources
+  podman artifact extract ghcr.io/shapebit-software/desktop:<version>-sources <directory>
   ```
 
 - **The installer**: the sources of everything on it, including the system
   it installs, are
-  [`shapebit-installer-sources.tar`](https://download.shapebit.software/shapebit-installer-sources.tar),
+  [`shapebit-medium-sources.tar`](https://download.shapebit.software/shapebit-medium-sources.tar),
   beside it.
 
 ## Software bill of materials
@@ -53,8 +53,8 @@ component, with its version and license, in SPDX 2.3 (`sbom.spdx.json`);
 those of November 2026 also in CycloneDX 1.6 (`sbom.cdx.json`):
 
 ```sh
-podman artifact pull ghcr.io/shapebit-software/os:<version>-sbom
-podman artifact extract ghcr.io/shapebit-software/os:<version>-sbom <directory>
+podman artifact pull ghcr.io/shapebit-software/desktop:<version>-sbom
+podman artifact extract ghcr.io/shapebit-software/desktop:<version>-sbom <directory>
 ```
 
 ## This guide
