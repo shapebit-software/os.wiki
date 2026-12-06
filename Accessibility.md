@@ -48,8 +48,9 @@ Everything in the desktop works from the keyboard:
   **Super+K** shows or hides it. Shift, Ctrl, and Alt on it hold for the
   next key; Shift pressed twice holds until pressed again. Its letters are
   those of the keyboard layout in use. **àé** has accented letters, Polish
-  ones among them. With Chinese (Pinyin), the characters to choose from show
-  above the keys.
+  ones among them. With an input method, such as Chinese (Pinyin), Japanese
+  (Mozc), or Korean (Hangul), the characters to choose from show above the
+  keys.
 - **Sticky keys**: press Shift, Ctrl, Alt, or Super once and it holds for the
   next key; twice, and it holds until you press it again.
 - **Slow keys**: a key counts only when held for a moment, so a key you brush
